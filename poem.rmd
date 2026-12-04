@@ -18,8 +18,6 @@ you, if you change any of this the git program will notice it and compromise you
 
 ## Second Verse
 <!--Put the first five lines of a poem by Robert Frost here!-->
-## Second Verse
-<!--Put the first five lines of a poem by Robert Frost here!-->
 
 *The Road Not Taken* — Robert Frost
 
@@ -29,8 +27,6 @@ And be one traveler, long I stood
 And looked down one as far as I could  
 To where it bent in the undergrowth;  
 
-## Third Verse
-<!--Put the first two verses of The Walrus and the Carpenter here!-->
 ## Third Verse
 <!--Put the first two verses of The Walrus and the Carpenter here!-->
 
